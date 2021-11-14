@@ -1,0 +1,1 @@
+# Trying to document my attempts to have a fully function replication of an esp32-ov7670 livestream project 
